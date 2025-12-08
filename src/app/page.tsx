@@ -118,17 +118,24 @@ const HomePage = React.memo(() => {
   // Hizmetler verilerini useMemo ile optimize et
   const yeniHizmetler = useMemo(() => [
     {
-      id: 'aile-hukuku',
-      baslik: 'Aile Hukuku',
-      aciklama: 'Boşanma, nafaka, velayet, mal paylaşımı ve aile içi uyuşmazlıklar konularında hukuki danışmanlık.',
-      icon: 'Users2',
-      link: '/hizmetler/aile-hukuku'
+      id: 'ticaret-hukuku',
+      baslik: 'Ticaret Hukuku',
+      aciklama: 'Ticari sözleşmeler, şirketler arası uyuşmazlıklar, ticari alacak tahsili ve kurumsal danışmanlık hizmetleri.',
+      icon: 'Briefcase',
+      link: '/ticaret-hukuku-avukati'
+    },
+    {
+      id: 'vergi-hukuku',
+      baslik: 'Vergi Hukuku',
+      aciklama: 'Vergi uyuşmazlıkları, vergi davaları, idari itirazlar ve vergi cezalarına karşı savunma hizmetleri.',
+      icon: 'Building2',
+      link: '/hizmetler/vergi-hukuku'
     },
     {
       id: 'is-hukuku',
       baslik: 'İş Hukuku',
       aciklama: 'İşçi-işveren uyuşmazlıkları, iş sözleşmeleri, iş güvenliği ve sosyal güvenlik konularında hukuki danışmanlık.',
-      icon: 'Briefcase',
+      icon: 'Users2',
       link: '/hizmetler/is-hukuku'
     },
     {
@@ -151,13 +158,6 @@ const HomePage = React.memo(() => {
       aciklama: 'Miras davaları, vasiyetname, miras paylaşımı ve miras hukuku konularında danışmanlık.',
       icon: 'Scale',
       link: '/hizmetler/miras-hukuku'
-    },
-    {
-      id: 'gayrimenkul-hukuku',
-      baslik: 'Gayrimenkul Hukuku',
-      aciklama: 'Tapu işlemleri, kat mülkiyeti, kentsel dönüşüm ve gayrimenkul uyuşmazlıkları konularında hukuki danışmanlık.',
-      icon: 'Building2',
-      link: '/hizmetler/gayrimenkul-hukuku'
     }
   ], []);
 

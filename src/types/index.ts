@@ -33,6 +33,7 @@ export interface BlogYazisi {
   meta_description?: string;
   read_time: string;
   show_on_homepage?: boolean;
+  show_on_ticaret_page?: boolean;
 }
 
 export interface IletisimBilgileri {

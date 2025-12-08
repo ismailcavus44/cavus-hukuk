@@ -57,7 +57,8 @@ const BlogDuzenlePage = () => {
     slug: '',
     meta_title: '',
     meta_description: '',
-    show_on_homepage: false
+    show_on_homepage: false,
+    show_on_ticaret_page: false
   });
 
   // İç link önerileri (component içinde)
@@ -330,7 +331,8 @@ const BlogDuzenlePage = () => {
           slug: data.slug || '',
           meta_title: data.meta_title || '',
           meta_description: data.meta_description || '',
-          show_on_homepage: data.show_on_homepage || false
+          show_on_homepage: data.show_on_homepage || false,
+          show_on_ticaret_page: data.show_on_ticaret_page || false
         });
       }
     } catch (error) {
@@ -407,7 +409,8 @@ const BlogDuzenlePage = () => {
           slug: formData.slug,
           meta_title: formData.meta_title,
           meta_description: formData.meta_description,
-          show_on_homepage: formData.show_on_homepage
+          show_on_homepage: formData.show_on_homepage,
+          show_on_ticaret_page: formData.show_on_ticaret_page
         })
         .eq('id', params.id);
 
@@ -873,6 +876,25 @@ const BlogDuzenlePage = () => {
                   </div>
                   <p className="text-xs text-gray-500 mt-1 ml-6">
                     Bu yazı anasayfadaki blog bölümünde görünecek (maksimum 9 yazı)
+                  </p>
+                </div>
+
+                {/* Ticaret Hukuku Sayfasında Göster */}
+                <div className="mt-4">
+                  <div className="flex items-center">
+                    <input
+                      type="checkbox"
+                      id="showOnTicaretPage"
+                      checked={formData.show_on_ticaret_page}
+                      onChange={(e) => setFormData(prev => ({ ...prev, show_on_ticaret_page: e.target.checked }))}
+                      className="h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded"
+                    />
+                    <label htmlFor="showOnTicaretPage" className="ml-2 block text-sm font-medium text-gray-700">
+                      Ticaret Hukuku Sayfasında Göster
+                    </label>
+                  </div>
+                  <p className="text-xs text-gray-500 mt-1 ml-6">
+                    Bu yazı Ticaret Hukuku sayfasındaki makale bölümünde görünecek
                   </p>
                 </div>
               </div>

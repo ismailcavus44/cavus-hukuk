@@ -59,31 +59,52 @@ const HizmetlerPage = () => {
   // Hizmetler verilerini useMemo ile optimize et - LCP için kritik
   const hizmetler = useMemo(() => [
     {
-      id: 'aile-hukuku',
-      baslik: 'Aile Hukuku',
-      aciklama: 'Boşanma, nafaka, velayet, mal paylaşımı ve aile içi uyuşmazlıklar konularında hukuki danışmanlık.',
-      icon: Heart,
-      link: '/hizmetler/aile-hukuku',
+      id: 'ticaret-hukuku',
+      baslik: 'Ticaret Hukuku',
+      aciklama: 'Ticari sözleşmeler, şirketler arası uyuşmazlıklar, ticari alacak tahsili ve kurumsal danışmanlık hizmetleri.',
+      icon: Briefcase,
+      link: '/ticaret-hukuku-avukati',
       detaylar: [
-        'Boşanma davaları (anlaşmalı ve çekişmeli)',
-        'Nafaka ve velayet işlemleri',
-        'Mal paylaşımı ve nafaka hesaplamaları',
-        'Evlat edinme işlemleri',
-        'Aile içi şiddet vakaları',
-        'Nişan ve evlilik sözleşmeleri'
+        'Ticari sözleşmelerin hazırlanması ve revizesi',
+        'Şirketler arası uyuşmazlıkların çözümü',
+        'Ticari alacak tahsili ve icra takibi',
+        'KVKK ve uyum danışmanlığı',
+        'Ortaklık ilişkileri ve hisse devri',
+        'Ticari ceza dosyaları'
       ],
       ozellikler: [
-        'Aile hukuku alanında hizmet',
-        'Hukuki danışmanlık hizmeti',
-        'Profesyonel yaklaşım',
-        'Müvekkil odaklı hizmet'
+        'Ticaret hukuku alanında uzmanlık',
+        'Kurumsal danışmanlık hizmeti',
+        'Önleyici hukuk yaklaşımı',
+        'Şirket odaklı çözümler'
+      ]
+    },
+    {
+      id: 'vergi-hukuku',
+      baslik: 'Vergi Hukuku',
+      aciklama: 'Vergi uyuşmazlıkları, vergi davaları, idari itirazlar ve vergi cezalarına karşı savunma hizmetleri.',
+      icon: Building2,
+      link: '/hizmetler/vergi-hukuku',
+      detaylar: [
+        'Vergi uyuşmazlıklarında temsil',
+        'Vergi davaları ve itiraz süreçleri',
+        'Vergi incelemesi savunması',
+        'Vergi cezalarına karşı hukuki destek',
+        'Vergi planlaması danışmanlığı',
+        'Transfer fiyatlandırması hukuku'
+      ],
+      ozellikler: [
+        'Vergi hukuku alanında uzmanlık',
+        'Mali müşavirlerle entegre çalışma',
+        'Stratejik hukuki danışmanlık',
+        'Müvekkil haklarının korunması'
       ]
     },
     {
       id: 'is-hukuku',
       baslik: 'İş Hukuku',
       aciklama: 'İşçi-işveren uyuşmazlıkları, iş sözleşmeleri, iş güvenliği ve sosyal güvenlik konularında hukuki danışmanlık.',
-      icon: Briefcase,
+      icon: Shield,
       link: '/hizmetler/is-hukuku',
       detaylar: [
         'İş sözleşmesi hazırlama ve müzakereler',
@@ -104,7 +125,7 @@ const HizmetlerPage = () => {
       id: 'ceza-hukuku',
       baslik: 'Ceza Hukuku',
       aciklama: 'Ceza davalarında savunma, soruşturma ve kovuşturma süreçlerinde hukuki danışmanlık ve temsil.',
-      icon: Shield,
+      icon: Heart,
       link: '/hizmetler/ceza-hukuku',
       detaylar: [
         'Ceza davalarında savunma',
@@ -125,7 +146,7 @@ const HizmetlerPage = () => {
       id: 'idare-hukuku',
       baslik: 'İdare Hukuku',
       aciklama: 'Kamu kurumları ile vatandaşlar arasındaki uyuşmazlıklarda hukuki danışmanlık ve temsil.',
-      icon: Building2,
+      icon: Scale,
       link: '/hizmetler/idare-hukuku',
       detaylar: [
         'İdari işlemlerin iptali davaları',
@@ -142,48 +163,27 @@ const HizmetlerPage = () => {
         'Vatandaş haklarının korunması'
       ]
     },
-          {
-        id: 'gayrimenkul-hukuku',
-        baslik: 'Gayrimenkul Hukuku',
-        aciklama: 'Emlak hukuku, kat mülkiyeti, imar hukuku ve gayrimenkul uyuşmazlıklarında hukuki danışmanlık.',
-        icon: Scale,
-        link: '/hizmetler/gayrimenkul-hukuku',
-        detaylar: [
-          'Kat mülkiyeti ve imar davaları',
-          'Kentsel dönüşüm süreçleri',
-          'Kamulaştırma davaları',
-          'Tapu iptal ve tescil davaları',
-          'Emlak hukuku danışmanlığı',
-          'Gayrimenkul sözleşmeleri'
-        ],
-        ozellikler: [
-          'Gayrimenkul hukuku alanında uzmanlık',
-          'Emlak hukuku danışmanlığı',
-          'Taşınmaz işlemleri danışmanlığı',
-          'Sözleşme ve dava süreci yönetimi'
-        ]
-      },
-      {
-        id: 'miras-hukuku',
-        baslik: 'Miras Hukuku',
-        aciklama: 'Miras davaları, vasiyetname, miras paylaşımı ve miras hukuku konularında danışmanlık.',
-        icon: Scale,
-        link: '/hizmetler/miras-hukuku',
-        detaylar: [
-          'Vasiyetname hazırlama ve düzenleme',
-          'Mirasçılık belgesi işlemleri',
-          'Miras paylaşımı ve tenkis davaları',
-          'Mirasın reddi ve mirasçılıktan çıkarma',
-          'Miras davaları ve uyuşmazlık çözümü',
-          'Dijital varlıkların miras hukuku'
-        ],
-        ozellikler: [
-          'Miras hukuku alanında hizmet',
-          'Miras hukuku danışmanlığı',
-          'Vasiyetname hizmeti',
-          'Müvekkil odaklı yaklaşım'
-        ]
-      }
+    {
+      id: 'miras-hukuku',
+      baslik: 'Miras Hukuku',
+      aciklama: 'Miras davaları, vasiyetname, miras paylaşımı ve miras hukuku konularında danışmanlık.',
+      icon: Scale,
+      link: '/hizmetler/miras-hukuku',
+      detaylar: [
+        'Vasiyetname hazırlama ve düzenleme',
+        'Mirasçılık belgesi işlemleri',
+        'Miras paylaşımı ve tenkis davaları',
+        'Mirasın reddi ve mirasçılıktan çıkarma',
+        'Miras davaları ve uyuşmazlık çözümü',
+        'Dijital varlıkların miras hukuku'
+      ],
+      ozellikler: [
+        'Miras hukuku alanında hizmet',
+        'Miras hukuku danışmanlığı',
+        'Vasiyetname hizmeti',
+        'Müvekkil odaklı yaklaşım'
+      ]
+    }
   ], []);
 
   return (

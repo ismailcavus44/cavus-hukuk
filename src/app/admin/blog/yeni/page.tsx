@@ -30,7 +30,8 @@ const YeniBlogPage = () => {
     slug: '',
     meta_title: '',
     meta_description: '',
-    show_on_homepage: false
+    show_on_homepage: false,
+    show_on_ticaret_page: false
   });
 
   // Görsel yükleme fonksiyonu
@@ -414,7 +415,8 @@ const YeniBlogPage = () => {
           slug: formData.slug,
           meta_title: formData.meta_title,
           meta_description: formData.meta_description,
-          show_on_homepage: formData.show_on_homepage
+          show_on_homepage: formData.show_on_homepage,
+          show_on_ticaret_page: formData.show_on_ticaret_page
         }]);
 
       if (error) {
@@ -894,6 +896,25 @@ const YeniBlogPage = () => {
                 </div>
                 <p className="text-xs text-gray-500 mt-1 ml-6">
                   Bu yazı anasayfadaki blog bölümünde görünecek (maksimum 9 yazı)
+                </p>
+              </div>
+
+              {/* Ticaret Hukuku Sayfasında Göster */}
+              <div className="mt-4">
+                <div className="flex items-center">
+                  <input
+                    type="checkbox"
+                    id="showOnTicaretPage"
+                    checked={formData.show_on_ticaret_page}
+                    onChange={(e) => setFormData(prev => ({ ...prev, show_on_ticaret_page: e.target.checked }))}
+                    className="h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded"
+                  />
+                  <label htmlFor="showOnTicaretPage" className="ml-2 block text-sm font-medium text-gray-700">
+                    Ticaret Hukuku Sayfasında Göster
+                  </label>
+                </div>
+                <p className="text-xs text-gray-500 mt-1 ml-6">
+                  Bu yazı Ticaret Hukuku sayfasındaki makale bölümünde görünecek
                 </p>
               </div>
             </div>

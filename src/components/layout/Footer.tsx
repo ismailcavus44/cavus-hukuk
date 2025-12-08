@@ -87,6 +87,11 @@ const Footer = () => {
                   Ankara İdare Avukatı
                 </Link>
               </li>
+              <li>
+                <Link href="/ticaret-hukuku-avukati" className="text-slate-300 hover:text-white transition-colors" aria-label="Ticaret hukuku hizmetleri sayfasına git">
+                  Ticaret Hukuku
+                </Link>
+              </li>
             </ul>
           </div>
 
