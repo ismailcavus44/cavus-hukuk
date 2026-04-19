@@ -1,0 +1,219 @@
+{
+    "redirects": [
+      {
+        "source": "/hakkimizda",
+        "destination": "https://www.ismailcavus.com.tr/av-ismail-cavus/",
+        "permanent": true
+      },
+      {
+        "source": "/ekip",
+        "destination": "https://www.ismailcavus.com.tr/av-ismail-cavus/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler",
+        "destination": "https://www.ismailcavus.com.tr/",
+        "permanent": true
+      },
+      {
+        "source": "/blog",
+        "destination": "https://www.ismailcavus.com.tr/blog/",
+        "permanent": true
+      },
+      {
+        "source": "/iletisim",
+        "destination": "https://www.ismailcavus.com.tr/iletisim/",
+        "permanent": true
+      },
+      {
+        "source": "/gizlilik-politikasi",
+        "destination": "https://www.ismailcavus.com.tr/kvkk-aydinlatma-metni/",
+        "permanent": true
+      },
+      {
+        "source": "/kullanim-kosullari",
+        "destination": "https://www.ismailcavus.com.tr/kvkk-aydinlatma-metni/",
+        "permanent": true
+      },
+      {
+        "source": "/cerez-politikasi",
+        "destination": "https://www.ismailcavus.com.tr/kvkk-aydinlatma-metni/",
+        "permanent": true
+      },
+      {
+        "source": "/ankara-ceza-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ankara-ceza-avukati/",
+        "permanent": true
+      },
+      {
+        "source": "/ankara-is-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ankara-is-hukuku-avukati/",
+        "permanent": true
+      },
+      {
+        "source": "/ankara-bosanma-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ankara-bosanma-avukati/",
+        "permanent": true
+      },
+      {
+        "source": "/ticaret-hukuku-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ticaret-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/ankara-trafik-kazasi-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ankara-trafik-kazasi-avukati/",
+        "permanent": true
+      },
+      {
+        "source": "/ankara-icra-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ankara-icra-avukati/",
+        "permanent": true
+      },
+      {
+        "source": "/ankara-miras-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ankara-miras-avukati/",
+        "permanent": true
+      },
+      {
+        "source": "/ankara-idare-avukati",
+        "destination": "https://www.ismailcavus.com.tr/ankara-idare-avukati/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/ticaret-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/ticaret-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/vergi-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/idare-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/is-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/is-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/ceza-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/ceza-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/idare-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/idare-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/miras-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/miras-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/aile-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/aile-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/gayrimenkul-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/gayrimenkul-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/hizmetler/tazminat-hukuku",
+        "destination": "https://www.ismailcavus.com.tr/tazminat-hukuku/",
+        "permanent": true
+      },
+      {
+        "source": "/sirket-nasil-kurulur-detayli-rehber",
+        "destination": "https://www.ismailcavus.com.tr/sirket-nasil-kurulur-detayli-rehber/",
+        "permanent": true
+      },
+      {
+        "source": "/yakalama-karari-nedir-sartlari-nelerdir",
+        "destination": "https://www.ismailcavus.com.tr/yakalama-karari-nedir-sartlari-nelerdir/",
+        "permanent": true
+      },
+      {
+        "source": "/gozalti-nedir-gozalti-suresi-sartlari-nelerdir",
+        "destination": "https://www.ismailcavus.com.tr/gozalti-nedir-gozalti-suresi-sartlari-nelerdir/",
+        "permanent": true
+      },
+      {
+        "source": "/adli-kontrol-nedir-nasil-uygulanir",
+        "destination": "https://www.ismailcavus.com.tr/adli-kontrol-nedir-nasil-uygulanir/",
+        "permanent": true
+      },
+      {
+        "source": "/tutuklama-nedir-itiraz-nasil-yapilir",
+        "destination": "https://www.ismailcavus.com.tr/tutuklama-nedir-itiraz-nasil-yapilir/",
+        "permanent": true
+      },
+      {
+        "source": "/ceza-kovusturma-sureci-nasil-ilerler",
+        "destination": "https://www.ismailcavus.com.tr/ceza-kovusturma-sureci-nasil-ilerler/",
+        "permanent": true
+      },
+      {
+        "source": "/ceza-sorusturma-sureci-nasil-ilerler",
+        "destination": "https://www.ismailcavus.com.tr/ceza-sorusturma-sureci-nasil-ilerler/",
+        "permanent": true
+      },
+      {
+        "source": "/ceza-davasi-nedir",
+        "destination": "https://www.ismailcavus.com.tr/ceza-davasi-nedir/",
+        "permanent": true
+      },
+      {
+        "source": "/katalog-suclar-ne-demek",
+        "destination": "https://www.ismailcavus.com.tr/katalog-suclar-ne-demek/",
+        "permanent": true
+      },
+      {
+        "source": "/cezaevine-girenin-ilk-mahkemesi-ne-zaman-olur",
+        "destination": "https://www.ismailcavus.com.tr/cezaevine-girenin-ilk-mahkemesi-ne-zaman-olur/",
+        "permanent": true
+      },
+      {
+        "source": "/kacakcilik-sucunun-cezasi",
+        "destination": "https://www.ismailcavus.com.tr/kacakcilik-sucunun-cezasi/",
+        "permanent": true
+      },
+      {
+        "source": "/kesinlesmis-ceza-bozulur-mu",
+        "destination": "https://www.ismailcavus.com.tr/kesinlesmis-ceza-bozulur-mu/",
+        "permanent": true
+      },
+      {
+        "source": "/haksiz-tutuklama-tazminat-davasi-nasil-acilir",
+        "destination": "https://www.ismailcavus.com.tr/haksiz-tutuklama-tazminat-davasi-nasil-acilir/",
+        "permanent": true
+      },
+      {
+        "source": "/banka-hesabi-kiralama-sucu-cezasi",
+        "destination": "https://www.ismailcavus.com.tr/banka-hesabi-kiralama-sucu-cezasi/",
+        "permanent": true
+      },
+      {
+        "source": "/infazin-ertelenmesi-nasil-gerceklesir",
+        "destination": "https://www.ismailcavus.com.tr/infazin-ertelenmesi-nasil-gerceklesir/",
+        "permanent": true
+      },
+      {
+        "source": "/bahis-dolandiriciligi-cezasi",
+        "destination": "https://www.ismailcavus.com.tr/bahis-dolandiriciligi-cezasi/",
+        "permanent": true
+      },
+      {
+        "source": "/kosullu-saliverilme-sureleri-ne-kadardir",
+        "destination": "https://www.ismailcavus.com.tr/kosullu-saliverilme-sureleri-ne-kadardir/",
+        "permanent": true
+      },
+      {
+        "source": "/(.*)",
+        "destination": "https://www.ismailcavus.com.tr/$1",
+        "permanent": true
+      }
+    ]
+  }
